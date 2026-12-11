@@ -11,17 +11,14 @@ import java.util.Set;
 
 public class Main {
    static void main(String[] args) {
-       Set<String> Aluno = new HashSet<>();
-       Aluno.add("Artur");
-       Aluno.add("Marcelo");
-       Aluno.add("Artur");
+       Aluno a1 = new Aluno(1, "Artur", "A", 9.0);
+       Aluno a2 = new Aluno(1, "Artur", "A", 9.0);   // outro objeto, mesmo id
 
-       Set<String> nomes = new HashSet<>();
-       System.out.println(nomes.add("Artur"));     // true  (entrou)
-       System.out.println(nomes.add("Marcelo"));   // true  (entrou)
-       System.out.println(nomes.add("Artur"));     // false (já existia, foi ignorado)
+       Set<Aluno> alunos = new HashSet<>();
+       alunos.add(a1);
+       alunos.add(a2);
 
-       System.out.println("Tamanho: " + nomes.size());   // 2
-       System.out.println(nomes);
+       System.out.println(alunos.size());
+       System.out.println(a1.equals(a2));
    }
 }
