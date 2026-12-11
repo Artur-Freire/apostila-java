@@ -5,20 +5,13 @@ import com.arturfreire.dao.AlunoDAOImpl;
 import com.arturfreire.model.Aluno;
 
 import java.sql.SQLException;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
+import java.util.*;
 
 public class Main {
    static void main(String[] args) {
-       Aluno a1 = new Aluno(1, "Artur", "A", 9.0);
-       Aluno a2 = new Aluno(1, "Artur", "A", 9.0);   // outro objeto, mesmo id
-
-       Set<Aluno> alunos = new HashSet<>();
-       alunos.add(a1);
-       alunos.add(a2);
-
-       System.out.println(alunos.size());
-       System.out.println(a1.equals(a2));
+       Map<Integer, Aluno> buscar = new HashMap<>();
+       buscar.put(3, new Aluno(3, "Artur", "A", 9.0));
+       Aluno aluno = buscar.get(3);
+       System.out.println("Aluno: " + aluno);
    }
 }
