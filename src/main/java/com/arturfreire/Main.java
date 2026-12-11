@@ -15,5 +15,13 @@ public class Main {
        Aluno.add("Artur");
        Aluno.add("Marcelo");
        Aluno.add("Artur");
-    }
+
+       Set<String> nomes = new HashSet<>();
+       System.out.println(nomes.add("Artur"));     // true  (entrou)
+       System.out.println(nomes.add("Marcelo"));   // true  (entrou)
+       System.out.println(nomes.add("Artur"));     // false (já existia, foi ignorado)
+
+       System.out.println("Tamanho: " + nomes.size());   // 2
+       System.out.println(nomes);
+   }
 }
